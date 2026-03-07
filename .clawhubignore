@@ -1,0 +1,15 @@
+**/dist/**
+**/build/**
+**/coverage/**
+**/*.test.*
+**/*.spec.*
+docs/**
+examples/**
+requirements.txt
+.git/
+.gitignore
+.env
+LICENSE
+__pycache__/
+*.pyc
+README.md
