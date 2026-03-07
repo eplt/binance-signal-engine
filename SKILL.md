@@ -9,7 +9,6 @@ metadata:
     requires:
       bins:
         - python3
-        - pip
     install:
       - kind: uv
         package: ccxt pandas numpy ta
