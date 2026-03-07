@@ -1,7 +1,7 @@
 ---
 name: binance-signal-engine
 description: Multi-timeframe crypto technical analysis with scored trading signals, structured trade plans, and position sizing via Binance public API. Use when user asks to "analyze BTC", "what's the signal on ETH/USDT", "crypto analysis", "trade setup for SOL", "scan crypto pairs", "check the trend on BTC", "multi-timeframe analysis", "generate a trading signal", "what's the bias on ETH", "TA on BTC/USDT", "is it a good time to buy BTC", or "position size for a crypto trade".
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/eplt/binance_signal_engine
 metadata:
   openclaw:
@@ -161,7 +161,3 @@ This skill may be invoked automatically by the agent when your request matches t
 ## Trust Statement
 
 By installing this skill, you trust that: (1) the `ccxt` library will make HTTPS requests to Binance's public REST API to fetch candle data, and (2) all analysis runs locally on your machine. No credentials are required or sent. Only install if you are comfortable with public market data requests to `api.binance.com`.
-```
-
----
-
