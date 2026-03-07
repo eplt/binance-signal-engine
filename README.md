@@ -98,6 +98,10 @@ python3 scripts/binance_signal_engine.py BTC/USDT -m futures -l 3 -b 5000 -r 2
 
 Each layer contributes independently to a composite score. The trend regime contextualises how momentum and trigger signals are interpreted — a bullish stochastic cross from oversold carries more weight in a bullish regime than a bearish one.
 
+## Documentation
+
+Full documentation is in **[references/guide.md](references/guide.md)**. The guide covers configuration, indicators, scoring, trade plans, position sizing, and examples. Review it for detailed explanations and common scenarios.
+
 ## Configuration
 
 Create a JSON file and pass it with `--config`:
