@@ -12,12 +12,12 @@ Binance Signal Engine layers three timeframes (1D / 4H / 15m) into a single weig
 
 ```
 ═══════════════════════════════════════════════════
-  BTC/USDT  |  SPOT  |  Score: 37.0
+  BTC/USDT  |  SPOT  |  Score: 70.0
 ═══════════════════════════════════════════════════
   Regime : bullish
   Bias   : STRONG BULLISH
   Action : BUY
-  Trend  : +25.0  |  Momentum: +7.0  |  Trigger: +5.0
+  Trend  : +35.0  |  Momentum: +15.0  |  Trigger: +20.0
 
   Signal Reasons:
     • Price > EMA50 (1D)
@@ -26,6 +26,7 @@ Binance Signal Engine layers three timeframes (1D / 4H / 15m) into a single weig
     • MACD > Signal (4H)
     • MACD histogram rising (4H)
     • RSI reclaimed above oversold (38.2)
+    • Bullish volume spike (2.14x)
     ...
 
   Trade Plan (READY):
@@ -33,12 +34,12 @@ Binance Signal Engine layers three timeframes (1D / 4H / 15m) into a single weig
     Entry_type : market
     Entry      : 97432.10
     Stop_loss  : 95891.30
-    Take_profit: 100514.70
+    Take_profit: 100513.70
     Effective_risk_reward: 2.00
 
   Position Size:
-    Units      : 0.00648
-    Notional   : $631.48
+    Units      : 0.0649
+    Notional   : $6,323.34
     Risk Budget: $100.00
 ═══════════════════════════════════════════════════
 ```
